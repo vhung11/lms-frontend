@@ -1,0 +1,46 @@
+<main class="min-h-[80vh] flex items-center justify-center bg-gray-50 py-20">
+  <div class="container mx-auto px-6">
+    <div class="max-w-xl mx-auto">
+      <div class="bg-white rounded-3xl shadow-xl overflow-hidden text-center p-8 md:p-12 relative">
+        
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-2 bg-gradient-to-r from-blue-600 to-violet-600"></div>
+
+        <div class="mb-8 flex justify-center">
+          <div class="w-24 h-24 bg-green-100 rounded-full flex items-center justify-center text-green-600 text-5xl animate-bounce">
+            <i class="fas fa-check-circle"></i>
+          </div>
+        </div>
+
+        <h2 class="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Thanh toán thành công!</h2>
+        <p class="text-lg text-gray-600 mb-8 leading-relaxed">
+          Cảm ơn bạn đã tin tưởng LanguaLMS. Hệ thống đã xác nhận đơn hàng và kích hoạt toàn bộ quyền truy cập bài học cho bạn.
+        </p>
+
+        <div class="bg-gray-50 rounded-2xl p-6 mb-8 border border-dashed border-gray-300">
+          <p class="text-sm uppercase tracking-wider text-gray-500 font-semibold mb-2">Mã số đơn hàng</p>
+          <div class="text-2xl font-mono font-bold text-blue-600">
+            #{{ orderId() || 'N/A' }}
+          </div>
+        </div>
+
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+          <a [routerLink]="['/my-courses']"
+            class="bg-gradient-to-r from-blue-600 to-violet-600 text-white px-8 py-4 rounded-full font-bold hover:shadow-lg hover:opacity-90 transition duration-300 flex items-center justify-center gap-2">
+            <i class="fas fa-play-circle"></i>
+            Vào học ngay
+          </a>
+          <a [routerLink]="['/']"
+            class="border-2 border-gray-200 text-gray-600 px-8 py-4 rounded-full font-bold hover:bg-gray-100 transition duration-300">
+            Về trang chủ
+          </a>
+        </div>
+
+        <p class="mt-10 text-sm text-gray-500">
+          Gặp khó khăn khi truy cập? 
+          <a href="mailto:support.com" class="text-blue-600 hover:underline font-medium">Liên hệ hỗ trợ</a>
+        </p>
+
+      </div>
+    </div>
+  </div>
+</main>

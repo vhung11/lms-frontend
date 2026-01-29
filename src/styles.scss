@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.rating.color-negative .star-container .star {
+  svg {
+    fill: rgb(238, 179, 16) !important;
+  }
+  i {
+    color: rgb(238, 179, 16) !important;
+  }
+}
+
+.rating.color-ok .star-container .star {
+  svg {
+    fill: rgb(238, 179, 16) !important;
+  }
+  i {
+    color: rgb(238, 179, 16) !important;
+  }
+}
+
+.rating.color-positive .star-container .star {
+  svg {
+    fill: rgb(238, 179, 16) !important;
+  }
+  i {
+    color: rgb(238, 179, 16) !important;
+  }
+}
+
+.rating.color-default .star-container .star {
+  svg {
+    fill: rgb(238, 179, 16) !important;
+  }
+  i {
+    color: rgb(238, 179, 16) !important;
+  }
+}
